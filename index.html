@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio - Lisandro Romero</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="profile-image">
+                    <img src="assets/avatar.jpg" alt="Mi foto de perfil" id="profileImg">
+                </div>
+                <div class="profile-info">
+                    <h1 class="name">Lisandro Romero</h1>
+                    <h2 class="title">Full Stack Developer</h2>
+                    <div class="location-info">
+                        <div class="location-item">
+                            <strong>País:</strong> Argentina
+                        </div>
+                        <div class="location-item">
+                            <strong>Ciudad:</strong> Mendoza
+                        </div>
+                        <div class="location-item">
+                            <strong>Edad:</strong> 25
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="#hero">Lisandro Romero</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#experience">Trabajos</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Sobre mí -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>Sobre mi...</h2>
+            <p class="about-text">
+                Soy desarrollador Full Stack con experiencia trabajando en proyectos que combinan frontend y backend. Utilizo tecnologías como JavaScript, React, Node.js y PostgreSQL, junto con herramientas modernas de desarrollo. He participado en distintos desafíos técnicos que me permitieron aprender y aplicar buenas prácticas de programación. Me interesa seguir creciendo profesionalmente y aportar mis conocimientos en proyectos que generen impacto real.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2>Habilidades</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <p>Desarrollo de interfaces modernas y responsivas con React, HTML5, CSS3, y JavaScript ES6+. Manejo de estado con Redux y creación de SPAs optimizadas.</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <p>Desarrollo de APIs REST con Node.js y Express. Integración con bases de datos PostgreSQL y MongoDB. Autenticación JWT y arquitectura escalable.</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Bases de Datos</h3>
+                    <p>Diseño y optimización de bases de datos relacionales (PostgreSQL) y NoSQL (MongoDB). Consultas complejas, indexación y modelado de datos.</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Herramientas</h3>
+                    <p><strong>Control de versiones:</strong> Git, GitHub<br>
+                    <strong>Desarrollo:</strong> Visual Studio Code, Postman, Docker<br>
+                    <strong>Deploy:</strong> Vercel, Netlify, Railway</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Skills Personales</h3>
+                    <p>Trabajo colaborativo en equipos multidisciplinarios, metodologías ágiles, resolución de problemas complejos y aprendizaje continuo. Capacidad de liderazgo técnico y mentoring.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiencia Laboral -->
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <h2>Trabajos</h2>
+            <div class="experience-grid">
+                <div class="job-card">
+                    <div class="job-header">
+                        <h3>UNVEIL CREATORS CORP</h3>
+                        <div class="job-meta">
+                            <span class="job-title">Full Stack Developer</span>
+                            <span class="job-location">España(Remoto)</span>
+                        </div>
+                    </div>
+                    <p class="job-description">
+                        Desarrollo y mantenimiento de frontend y backend.
+                        <br>
+                        Diseño e integracion de APIs rest.
+                        <br>
+                        Mejora de performance y escalabilidad.
+                    </p>
+                </div>
+                <!-- Agrega más trabajos según necesites -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos Personales -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2>Proyectos Personales</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Airland®</h3>
+                    <p> E-commerce de zapatiilas Nike Air Force realizado con otras 6 personas</p>
+                    <a href="#" class="btn btn-outline">Visitar Web</a>
+                </div>
+                <div class="project-card">
+                    <h3>PokeApp</h3>
+                    <p>SPA(Single page aplication) consumiendo una API de pokemon</p>
+                    <a href="#" class="btn btn-outline">Visitar Web</a>
+                </div>
+                <div class="project-card">
+                    <h3>Amigo Secreto</h3>
+                    <p>Consiste en ingresar nombres de amigos para que se elija uno de ellos aleatoriamente</p>
+                    <a href="#" class="btn btn-outline">Visitar Web</a>
+                </div>
+                <div class="project-card">
+                    <h3>[Nombre del Proyecto 4]</h3>
+                    <p>[Descripción breve del proyecto y su propósito]</p>
+                    <a href="#" class="btn btn-outline">Visitar Web</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contacto -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contacto</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-group">
+                        <div class="contact-item">
+                            <strong>País:</strong> Argentina
+                        </div>
+                        <div class="contact-item">
+                            <strong>Ciudad:</strong> Mendoza
+                        </div>
+                        <div class="contact-item">
+                            <strong>Provincia:</strong> Mendoza
+                        </div>
+                    </div>
+                    <div class="contact-group">
+                        <div class="contact-item">
+                            <strong>Email:</strong> lisandro.romero@example.com
+                        </div>
+                        <div class="contact-item">
+                            <strong>LinkedIn:</strong> /in/lisandro-romero
+                        </div>
+                        <div class="contact-item">
+                            <strong>GitHub:</strong> /lisandro-romero
+                        </div>
+                    </div>
+                    <div class="contact-group">
+                        <div class="contact-item">
+                            <strong>Teléfono:</strong> +54 9 261 XXX-XXXX
+                        </div>
+                        <div class="contact-item">
+                            <strong>Website:</strong> lisandro-romero.dev
+                        </div>
+                        <div class="contact-item">
+                            <strong>Tipo de trabajo:</strong> Full-time / Freelance
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>¡Escribime!</h3>
+                    <form id="contactForm">
+                        <input type="text" placeholder="Tu nombre" required>
+                        <input type="email" placeholder="Tu email" required>
+                        <input type="text" placeholder="Asunto" required>
+                        <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">¡Enviar Mensaje!</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Lisandro Romero</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
