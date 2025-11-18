@@ -326,6 +326,20 @@ section h2::after {
     font-size: 14px;
 }
 
+.job-date {
+    color: var(--text-secondary);
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 3px;
+}
+
+.job-date i {
+    color: var(--accent-orange);
+    font-size: 13px;
+}
+
 .job-description {
     margin-bottom: 20px;
     color: var(--text-secondary);
